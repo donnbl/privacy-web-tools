@@ -19,3 +19,12 @@ Lightweight, zero-dependency browser utilities engineered by **[Diamond Prime Lt
 
 ## License
 MIT License
+
+## Flagship 2027 Browser Tools
+
+| Tool | Category | Link |
+|---|---|---|
+| **Online HTML, CSS & JS Editor** | Dev / AI Artifact Viewer | [dprime.org/tools/html-editor/](https://dprime.org/tools/html-editor/) |
+| **Offline PDF to JPG Converter** | Privacy PDF Utility | [dprime.org/tools/pdf-to-jpg-offline/](https://dprime.org/tools/pdf-to-jpg-offline/) |
+| **2027 Printable Calendar (PDF)** | Planning / Print CSS | [dprime.org/tools/2027-printable-calendar/](https://dprime.org/tools/2027-printable-calendar/) |
+| **Ramadan 2027 (1448 AH) Countdown** | Hijri Dates / Timer | [dprime.org/tools/ramadan-2027-countdown/](https://dprime.org/tools/ramadan-2027-countdown/) |
